@@ -1,0 +1,18 @@
+description: Ultralytics best model trained on C:\jurnal pui\project yolov11\klasfikasi-kematangan-3\data.yaml
+author: Ultralytics
+date: '2025-11-29T21:57:57.781421'
+version: 8.3.40
+license: AGPL-3.0 License (https://ultralytics.com/license)
+docs: https://docs.ultralytics.com
+stride: 32
+task: detect
+batch: 1
+imgsz:
+- 640
+- 640
+names:
+  0: belum matang
+  1: kematangan
+  2: matang
+  3: pisang
+  4: setengah matang
